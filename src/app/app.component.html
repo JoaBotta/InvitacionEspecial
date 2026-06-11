@@ -1,0 +1,48 @@
+﻿<div class="page-wrapper">
+  <div class="card">
+    <div class="brand">Brickell.</div>
+
+    <div class="tipo-selector">
+      <button
+        class="tipo-btn"
+        [class.active]="tipo === '20hs'"
+        (click)="setTipo('20hs')"
+      >
+        CENA &middot; 20HS
+      </button>
+      <button
+        class="tipo-btn"
+        [class.active]="tipo === '23hs'"
+        (click)="setTipo('23hs')"
+      >
+        AFTER &middot; 23HS
+      </button>
+    </div>
+
+    <div class="input-group">
+      <label for="nombre" class="label">Nombre del invitado</label>
+      <input
+        id="nombre"
+        type="text"
+        class="input"
+        placeholder="Ej: JOAQUIN BOTTA"
+        [(ngModel)]="nombre"
+        (ngModelChange)="onNombreChange()"
+        maxlength="40"
+      />
+    </div>
+
+    <div class="canvas-wrapper">
+      <canvas #canvas class="canvas-preview"></canvas>
+      <div *ngIf="!imageLoaded" class="canvas-loading">Cargando...</div>
+    </div>
+
+    <button
+      class="btn-descargar"
+      [disabled]="!imageLoaded"
+      (click)="descargar()"
+    >
+      Descargar invitacion
+    </button>
+  </div>
+</div>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="840" viewBox="0 0 500 840">
+  <defs>
+    <radialGradient id="bg23" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#1c1520"/>
+      <stop offset="60%" stop-color="#0d0b0f"/>
+      <stop offset="100%" stop-color="#060508"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="500" height="840" fill="#070507"/>
+  <rect width="500" height="840" fill="url(#bg23)"/>
+
+  <!-- Brickell. -->
+  <text x="250" y="78" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="28" fill="white" letter-spacing="2">Brickell.</text>
+
+  <line x1="90" y1="97" x2="410" y2="97" stroke="rgba(255,255,255,0.15)" stroke-width="0.8"/>
+
+  <!-- Green title line 1 -->
+  <text x="250" y="200" text-anchor="middle"
+        font-family="Impact, 'Arial Narrow', Arial, sans-serif"
+        font-style="italic" font-size="72" fill="#3aff52" letter-spacing="-1">PERMISO PASO</text>
+
+  <!-- White date overlay -->
+  <text x="250" y="248" text-anchor="middle"
+        font-family="Impact, Arial, sans-serif"
+        font-size="20" fill="white" letter-spacing="4">VIERNES 12 JUNIO</text>
+
+  <!-- Green title line 2 -->
+  <text x="250" y="330" text-anchor="middle"
+        font-family="Impact, 'Arial Narrow', Arial, sans-serif"
+        font-style="italic" font-size="97" fill="#3aff52" letter-spacing="-2">AL FONDO</text>
+
+  <!-- @handle -->
+  <text x="250" y="392" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="18" fill="white" font-weight="bold">@brickell.ok</text>
+
+  <!-- AFTER 23HS badge -->
+  <text x="250" y="438" text-anchor="middle"
+        font-family="Impact, Arial, sans-serif"
+        font-size="22" fill="white" letter-spacing="3">AFTER · 23HS</text>
+
+  <!-- Name box (overdrawn by canvas) -->
+  <rect x="75" y="458" width="350" height="68"
+        fill="rgba(255,255,255,0.02)"
+        stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+
+  <line x1="55" y1="562" x2="445" y2="562" stroke="rgba(255,255,255,0.1)" stroke-width="0.8"/>
+
+  <text x="250" y="590" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="11"
+        fill="rgba(255,255,255,0.6)" letter-spacing="1.5">NUEVO ESPACIO PARA DISFRUTAR CON AMIGOS,</text>
+  <text x="250" y="609" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="11"
+        fill="rgba(255,255,255,0.6)" letter-spacing="1.5">CENAS TRAGOS Y BUENA MUSICA</text>
+
+  <text x="250" y="644" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="12" fill="white" font-weight="bold"
+        letter-spacing="1">RIVADAVIA 430 VM - CBA - OPEN 22:00HS</text>
+
+  <line x1="40" y1="725" x2="460" y2="725" stroke="rgba(255,255,255,0.1)" stroke-width="0.8"/>
+
+  <text x="72"  y="754" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="rgba(255,255,255,0.4)" font-weight="bold">FERNET BRANCA</text>
+  <text x="170" y="754" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="rgba(255,255,255,0.4)" font-weight="bold">LA 100</text>
+  <text x="250" y="754" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="rgba(255,255,255,0.4)" font-weight="bold">SUPER BOL</text>
+  <text x="330" y="754" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="rgba(255,255,255,0.4)" font-weight="bold">SERNOVA</text>
+  <text x="420" y="754" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="rgba(255,255,255,0.4)" font-weight="bold">Liverpool</text>
+</svg>
