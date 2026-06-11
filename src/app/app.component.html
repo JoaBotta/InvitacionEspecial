@@ -42,7 +42,11 @@
       [disabled]="!imageLoaded"
       (click)="descargar()"
     >
-      Descargar invitacion
+      Guardar invitacion
     </button>
+
+    <div *ngIf="iosAviso" class="ios-aviso">
+      Tu navegador bloqueo la ventana. Toca y mantene presionada la imagen de arriba para guardarla en Fotos.
+    </div>
   </div>
 </div>

@@ -109,14 +109,49 @@ export class AppComponent implements AfterViewInit {
     return size;
   }
 
+  iosAviso = false;
+
+  get esIOS(): boolean {
+    return /iPad|iPhone|iPod/.test(navigator.userAgent) && !(window as any).MSStream;
+  }
+
   descargar(): void {
     const canvas = this.canvasRef.nativeElement;
-    const link = document.createElement('a');
     const suffix = this.nombre.trim()
       ? `_${this.nombre.trim().replace(/\s+/g, '_').toUpperCase()}`
       : '';
-    link.download = `INVITACION-ESPECIAL-${this.tipo.toUpperCase()}${suffix}.png`;
-    link.href = canvas.toDataURL('image/png');
-    link.click();
+    const filename = `INVITACION-ESPECIAL-${this.tipo.toUpperCase()}${suffix}.png`;
+
+    if (this.esIOS) {
+      // iOS Safari: abrir imagen en nueva pestaña para guardar con long-press
+      const dataUrl = canvas.toDataURL('image/png');
+      const win = window.open();
+      if (win) {
+        win.document.write(
+          `<html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>${filename}</title></head>` +
+          `<body style="margin:0;background:#000;display:flex;flex-direction:column;align-items:center;padding:16px;font-family:sans-serif;">` +
+          `<p style="color:#aaa;font-size:13px;margin-bottom:12px;">Manten presionada la imagen &rarr; Guardar en Fotos</p>` +
+          `<img src="${dataUrl}" style="max-width:100%;border-radius:8px;"/>` +
+          `</body></html>`
+        );
+        win.document.close();
+      } else {
+        this.iosAviso = true;
+      }
+      return;
+    }
+
+    // Android / Desktop: blob URL dispara descarga nativa
+    canvas.toBlob(blob => {
+      if (!blob) return;
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.download = filename;
+      link.href = url;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      setTimeout(() => URL.revokeObjectURL(url), 1500);
+    }, 'image/png');
   }
 }

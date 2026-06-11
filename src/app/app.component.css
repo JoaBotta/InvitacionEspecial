@@ -158,7 +158,16 @@
   transform: translateY(0);
 }
 
-.btn-descargar:disabled {
-  opacity: 0.3;
-  cursor: not-allowed;
+.ios-aviso {
+  margin-top: 12px;
+  padding: 12px 14px;
+  background: rgba(58, 255, 82, 0.08);
+  border: 1px solid rgba(58, 255, 82, 0.3);
+  border-radius: 6px;
+  color: #3aff52;
+  font-family: Arial, sans-serif;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  text-align: center;
+  letter-spacing: 0.5px;
 }
